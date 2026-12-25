@@ -5,21 +5,21 @@
 class Lnk < Formula
   desc "Git-native dotfiles management that doesn't suck"
   homepage "https://github.com/yarlson/lnk"
-  version "0.9.1"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yarlson/lnk/releases/download/v0.9.1/lnk_Darwin_x86_64.tar.gz"
-      sha256 "03283cc6593e24117ee8d6baa54b151471fbe53ccd636598311536ca7b5ebc53"
+      url "https://github.com/yarlson/lnk/releases/download/v0.10.0/lnk_Darwin_x86_64.tar.gz"
+      sha256 "fb238d3bc9d9e3d378889ed79a59c554ff419bc9158b713987bd914c9a82f07a"
 
       define_method(:install) do
         bin.install "lnk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yarlson/lnk/releases/download/v0.9.1/lnk_Darwin_arm64.tar.gz"
-      sha256 "e2f548de5746cfbacc01e2e4c5d232377c1e5d1d04188c81838271cab65a1905"
+      url "https://github.com/yarlson/lnk/releases/download/v0.10.0/lnk_Darwin_arm64.tar.gz"
+      sha256 "9df40f9c3f0f57890c7a7fd55d64b15c41c36da31259838de9360516a6f76fe6"
 
       define_method(:install) do
         bin.install "lnk"
@@ -29,15 +29,15 @@ class Lnk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yarlson/lnk/releases/download/v0.9.1/lnk_Linux_x86_64.tar.gz"
-      sha256 "e8e658ad04089b3e36ef56630f1cbf1b1f980ca68161823763d429fb4caa7acf"
+      url "https://github.com/yarlson/lnk/releases/download/v0.10.0/lnk_Linux_x86_64.tar.gz"
+      sha256 "00b6527328b02d353686e0f0101ff444df651c1a0c0899b9035950f52c093dde"
       define_method(:install) do
         bin.install "lnk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yarlson/lnk/releases/download/v0.9.1/lnk_Linux_arm64.tar.gz"
-      sha256 "c81b062f78c16798f4338c6b9145c39347dec1e96fc6d77f00b2921da6b0fdeb"
+      url "https://github.com/yarlson/lnk/releases/download/v0.10.0/lnk_Linux_arm64.tar.gz"
+      sha256 "8d773139fe8099d01dd8c2ac39333c75486b034a6f53a10a7489c3cf334df86c"
       define_method(:install) do
         bin.install "lnk"
       end
